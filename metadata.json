@@ -1,0 +1,6 @@
+{
+  "name": "Loan Management System",
+  "description": "An enterprise-grade, secure Loan Management System supporting multi-role RBAC, automatic credit scoring, custom repayment schedules, and interactive analytics dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
